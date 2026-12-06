@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Borang Pendaftaran</title>
+
+    <style>
+
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        p {
+            color: black;
+        }
+
+        nav {
+            background-color: darkblue;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        input, select, textarea {
+            padding: 10px;
+            width: 250px;
+            margin: 5px;
+            font-family: Arial;
+        }
+
+        .button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            width: auto;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>BORANG PENDAFTARAN</h1>
+
+    <hr width="50%">
+
+    <nav>
+        <a href="index.html">Utama</a>
+        <a href="maklumat.html">Maklumat Diri</a>
+        <a href="borang.html">Borang Pendaftaran</a>
+    </nav>
+
+    <h2>Maklumat Pendaftaran</h2>
+
+    <p>Sila lengkapkan borang pendaftaran di bawah.</p>
+
+    <form>
+
+        <p>Nama Penuh:</p>
+        <input type="text" placeholder="Masukkan nama penuh" required>
+
+        <p>Nombor Kad Pengenalan:</p>
+        <input type="text" placeholder="Contoh: 000000-00-0000" required>
+
+        <p>Jantina:</p>
+        <select required>
+            <option value="">-- Pilih Jantina --</option>
+            <option>Lelaki</option>
+            <option>Perempuan</option>
+        </select>
+
+        <p>Email:</p>
+        <input type="email" placeholder="Masukkan email" required>
+
+        <p>Nombor Telefon:</p>
+        <input type="tel" placeholder="Masukkan nombor telefon" required>
+
+        <p>Alamat:</p>
+        <textarea rows="4" placeholder="Masukkan alamat"></textarea>
+
+        <p>Pilihan Kursus:</p>
+        <select required>
+            <option value="">-- Pilih Kursus --</option>
+            <option>Diploma Teknologi Maklumat</option>
+            <option>Diploma Kejuruteraan Elektrik</option>
+            <option>Diploma Kejuruteraan Mekanikal</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Daftar" class="button">
+
+        <input type="reset" value="Padam" class="button">
+
+    </form>
+
+    <br><br>
+
+    <a href="index.html" class="button">Kembali</a>
+
+    <br><br>
+
+    <hr width="50%">
+
+    <p>Terima kasih kerana mendaftar.</p>
+
+</body>
+
+</html>
